@@ -1,0 +1,12 @@
+[submodule "deps/tolk"]
+	path = deps/tolk
+	url = https://github.com/dkager/tolk.git
+[submodule "deps/speechd-java"]
+	path = deps/speechd-java
+	url = https://github.com/brailcom/speechd-java.git
+[submodule "deps/ModTheSpire"]
+	path = deps/ModTheSpire
+	url = https://github.com/kiooeht/ModTheSpire.git
+[submodule "deps/BaseMod"]
+	path = deps/BaseMod
+	url = https://github.com/daviscook477/BaseMod.git

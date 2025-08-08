@@ -37,12 +37,14 @@
             <artifactId>Tolk</artifactId>
             <version>unknown</version>
             <scope>compile</scope>
+            <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>speechd</groupId>
             <artifactId>speechd</artifactId>
             <version>unknown</version>
             <scope>compile</scope>
+            <optional>true</optional>
         </dependency>
         <dependency>
             <groupId>com.moandjiezana.toml</groupId>
